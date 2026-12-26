@@ -2,6 +2,7 @@
 node_modules/
 
 # Ignore .env file which contains sensitive information
+.env
 
 # Uploaded images
 uploads/images/
@@ -13,6 +14,7 @@ uploads/images/
 npm-debug.log
 
 # Ignore Visual Studio Code settings folder
+.vscode/
 
 # Ignore JetBrains IDEs settings folder
 .idea/
@@ -57,4 +59,3 @@ node_modules/.cache/
 .DS_Store
 Thumbs.db
 ehthumbs.db
-config.bat
